@@ -6,6 +6,8 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充',
+    reports: 'レポート',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -112,6 +114,8 @@ export default {
     onTimeDelivery: '定時配達',
     itemsCount: '{count}件',
     quantity: '数量',
+    submittedOrders: '送信済み注文',
+    noSubmittedOrders: '送信済みの補充注文はまだありません',
     table: {
       orderNumber: '注文番号',
       orderId: '注文ID',
@@ -125,7 +129,8 @@ export default {
       totalValue: '合計金額',
       status: 'ステータス',
       expectedDelivery: '予定配達日',
-      actualDelivery: '実際の配達日'
+      actualDelivery: '実際の配達日',
+      leadTime: 'リードタイム'
     }
   },
 
@@ -188,6 +193,69 @@ export default {
     }
   },
 
+  // Restocking
+  restocking: {
+    title: '補充',
+    description: '予算を設定し、需要予測に基づいて品目を補充します',
+    budgetLabel: '利用可能な予算',
+    recommendedItems: '推奨補充品目',
+    totalCost: '合計コスト',
+    remainingBudget: '残り予算',
+    itemsRecommended: '推奨品目数',
+    overBudget: 'さらに{count}件の緊急品目が残り予算を超えています',
+    noRecommendations: 'この予算内で補充が必要な品目はありません。予算を増やすと推奨品目が表示されます。',
+    placeOrder: '注文する',
+    placingOrder: '注文中...',
+    orderPlaced: '注文{orderNumber}を送信しました。配達予定は{days}日後です。',
+    orderFailed: '注文の送信に失敗しました',
+    belowReorderPoint: '発注点以下',
+    days: '日',
+    table: {
+      sku: 'SKU',
+      item: '品目',
+      category: 'カテゴリ',
+      currentStock: '現在の在庫',
+      forecastedDemand: '予測需要',
+      recommendedQty: '推奨数量',
+      unitCost: '単価',
+      totalCost: '合計コスト',
+      urgency: '緊急度'
+    }
+  },
+
+  // Reports
+  reports: {
+    title: 'パフォーマンスレポート',
+    description: '四半期業績指標と月次動向を表示します',
+    noData: '選択したフィルターのデータがありません',
+    notApplicable: '該当なし',
+    quarterlyPerformance: {
+      title: '四半期業績',
+      quarter: '四半期',
+      totalOrders: '総注文数',
+      totalRevenue: '総収益',
+      avgOrderValue: '平均注文額',
+      fulfillmentRate: '履行率'
+    },
+    monthlyTrend: {
+      title: '月次収益動向'
+    },
+    monthOverMonth: {
+      title: '前月比分析',
+      month: '月',
+      orders: '注文数',
+      revenue: '収益',
+      change: '変化',
+      growthRate: '成長率'
+    },
+    summary: {
+      totalRevenueYTD: '総収益(年初来)',
+      avgMonthlyRevenue: '平均月次収益',
+      totalOrdersYTD: '総注文数(年初来)',
+      bestQuarter: '最高業績四半期'
+    }
+  },
+
   // Filters
   filters: {
     timePeriod: '期間',
@@ -204,6 +272,7 @@ export default {
     shipped: '出荷済み',
     processing: '処理中',
     backordered: 'バックオーダー',
+    submitted: '送信済み',
     inStock: '在庫あり',
     lowStock: '在庫僅少',
     adequate: '適量'
